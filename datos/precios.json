@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T01:22-03:00",
+ "actualizado": "2026-12-16T16:28-03:00",
  "dias_historial": 30,
  "tiendas": [
   {
@@ -67,8 +67,8 @@
    "unidad": "kg",
    "precios": {
     "jumbo": {
-     "nombre_producto": "Pechuga Deshuesada de Pollo Super Pollo Granel",
-     "url": "https://www.jumbo.cl/pechuga-deshuesada-de-pollo-super-pollo-granel/p",
+     "nombre_producto": "Pechuga Deshuesada de Pollo Sadia 1 kg",
+     "url": "https://www.jumbo.cl/pollo-pechuga-desh-2034037/p",
      "formato": null,
      "tamano": 1.0,
      "precio_envase": 6990,
@@ -804,12 +804,12 @@
      }
     },
     "unimarc": {
-     "nombre_producto": "Huevos Fundo Rio Alegre mediano blanco 30 un",
-     "url": "https://www.unimarc.cl/product/huevo-med-blanco-fm-fundo-r-alegre-30un",
+     "nombre_producto": "Huevos Santa Marta mediano blanco 30 un",
+     "url": "https://www.unimarc.cl/product/huevo-feria-mediano-blanco-s-marta-30un",
      "formato": null,
      "tamano": 30.0,
      "precio_envase": 6990,
-     "normal_envase": 7890,
+     "normal_envase": null,
      "precio": 6990,
      "precio_tarjeta": null,
      "fecha": "2026-12-16",
@@ -856,7 +856,7 @@
      "formato": null,
      "tamano": 1.0,
      "precio_envase": 990,
-     "normal_envase": 6450,
+     "normal_envase": null,
      "precio": 990,
      "precio_tarjeta": null,
      "fecha": "2026-12-16",
@@ -1200,6 +1200,25 @@
       "fecha": "2026-11-24"
      }
     },
+    "santaisabel": {
+     "nombre_producto": "Azúcar Cuisine & Co Blanca Granulada 1 kg",
+     "url": "https://www.santaisabel.cl/azucar-blanca-granulada-1-kg-cuisine-and-co-1821380/p",
+     "formato": null,
+     "tamano": 1.0,
+     "precio_envase": 1000,
+     "normal_envase": 1150,
+     "precio": 1000,
+     "precio_tarjeta": null,
+     "fecha": "2026-12-16",
+     "antes": {
+      "precio": 1000,
+      "fecha": "2026-12-09"
+     },
+     "min_30d": {
+      "precio": 1000,
+      "fecha": "2026-11-16"
+     }
+    },
     "tottus": {
      "nombre_producto": "Azúcar Blanca Granulada Tottus 1.1 Kg",
      "url": "https://www.tottus.cl/tottus-cl/articulo/156899051/azucar-blanca-g2-tottus-1-1-kg",
@@ -1324,13 +1343,13 @@
      }
     },
     "unimarc": {
-     "nombre_producto": "Harina Nuestra Cocina sin polvos 1 Kg",
-     "url": "https://www.unimarc.cl/product/harina-s-polvos-nuestra-cocina-1-kg",
+     "nombre_producto": "Harina Merkat sin polvos 1 Kg",
+     "url": "https://www.unimarc.cl/product/harina-s-polvo-merkat-1-kg",
      "formato": "1 Kg",
      "tamano": 1.0,
-     "precio_envase": 910,
-     "normal_envase": 1390,
-     "precio": 910,
+     "precio_envase": 950,
+     "normal_envase": null,
+     "precio": 950,
      "precio_tarjeta": null,
      "fecha": "2026-12-16",
      "antes": {
@@ -1909,25 +1928,6 @@
       "fecha": "2026-12-11"
      }
     },
-    "santaisabel": {
-     "nombre_producto": "Té Negro Emblem Tea Ceylon Blend Original 100 un.",
-     "url": "https://www.santaisabel.cl/te-negro-emblem-tea-ceylon-blend-original-100-un-267658/p",
-     "formato": null,
-     "tamano": 100.0,
-     "precio_envase": 1990,
-     "normal_envase": 2970,
-     "precio": 1990,
-     "precio_tarjeta": null,
-     "fecha": "2026-12-16",
-     "antes": {
-      "precio": 1990,
-      "fecha": "2026-12-09"
-     },
-     "min_30d": {
-      "precio": 1990,
-      "fecha": "2026-11-16"
-     }
-    },
     "tottus": {
      "nombre_producto": "Té Negro Ceylán Mildred 100 Un",
      "url": "https://www.tottus.cl/tottus-cl/articulo/110620442/te-mildred-100-bolsitas",
@@ -2014,13 +2014,13 @@
      }
     },
     "santaisabel": {
-     "nombre_producto": "Detergente Líquido Máxima 2 L",
-     "url": "https://www.santaisabel.cl/detergente-liquido-2-litros-maxima/p",
+     "nombre_producto": "Detergente Líquido Máxima 5 L",
+     "url": "https://www.santaisabel.cl/detergente-liquido-maxima-5-l/p",
      "formato": null,
-     "tamano": 2.0,
-     "precio_envase": 1890,
+     "tamano": 5.0,
+     "precio_envase": 4520,
      "normal_envase": null,
-     "precio": 2835,
+     "precio": 2712,
      "precio_tarjeta": null,
      "fecha": "2026-12-16",
      "antes": {
@@ -2288,12 +2288,12 @@
      }
     },
     "santaisabel": {
-     "nombre_producto": "Limpiador de Pisos Poett Espiritu Play 1.8 L",
-     "url": "https://www.santaisabel.cl/limpiador-liquido-espiritu-joven-1-8-l-689212/p",
+     "nombre_producto": "Limpiador de Pisos Poett Flores de Primavera 1.8 L",
+     "url": "https://www.santaisabel.cl/limpiador-liquido-poett-primavera-1-8-l/p",
      "formato": null,
      "tamano": 1.8,
      "precio_envase": 2390,
-     "normal_envase": 3050,
+     "normal_envase": 3150,
      "precio": 1195,
      "precio_tarjeta": null,
      "fecha": "2026-12-16",
@@ -3309,13 +3309,13 @@
      }
     },
     "unimarc": {
-     "nombre_producto": "Pan de molde Pierre blanco XL 700 g",
-     "url": "https://www.unimarc.cl/product/pan-pierre-xl-blanco-700-gr",
-     "formato": "700 g",
-     "tamano": 0.7,
-     "precio_envase": 2000,
-     "normal_envase": 2290,
-     "precio": 2143,
+     "nombre_producto": "Pan molde blanco cena edición limitada 500g",
+     "url": "https://www.unimarc.cl/product/pan-molde-blanco-ed-limitada-cena-500-gr",
+     "formato": "500 g",
+     "tamano": 0.5,
+     "precio_envase": 1500,
+     "normal_envase": 1890,
+     "precio": 2250,
      "precio_tarjeta": null,
      "fecha": "2026-12-16",
      "antes": {
@@ -5019,8 +5019,8 @@
    "unidad": "kg",
    "precios": {
     "jumbo": {
-     "nombre_producto": "Manzana Fuji Importada Granel (2 a 3 un. Aprox)",
-     "url": "https://www.jumbo.cl/manzana-fuji-granel-2/p",
+     "nombre_producto": "Manzana Sugarbee Granel",
+     "url": "https://www.jumbo.cl/manzana-sugar-bee-kg-1863058-kg/p",
      "formato": null,
      "tamano": 1.0,
      "precio_envase": 1345,
