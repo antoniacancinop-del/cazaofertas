@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-29T14:18-03:00",
+ "actualizado": "2026-12-30T15:57-03:00",
  "dias_historial": 30,
  "tiendas": [
   {
    "id": "jumbo",
    "nombre": "Jumbo",
    "estado": "ok",
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "productos": 52,
    "solo_ofertas": false
   },
@@ -14,8 +14,8 @@
    "id": "santaisabel",
    "nombre": "Santa Isabel",
    "estado": "ok",
-   "fecha": "2026-12-29",
-   "productos": 48,
+   "fecha": "2026-12-30",
+   "productos": 49,
    "solo_ofertas": false
   },
   {
@@ -37,23 +37,23 @@
    "id": "unimarc",
    "nombre": "Unimarc",
    "estado": "ok",
-   "fecha": "2026-12-29",
-   "productos": 53,
+   "fecha": "2026-12-30",
+   "productos": 52,
    "solo_ofertas": false
   },
   {
    "id": "alvi",
    "nombre": "Alvi",
    "estado": "ok",
-   "fecha": "2026-12-29",
-   "productos": 41,
+   "fecha": "2026-12-30",
+   "productos": 42,
    "solo_ofertas": false
   },
   {
    "id": "super10",
    "nombre": "Super10 (ex Mayorista 10)",
    "estado": "ok",
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-30",
    "productos": 1,
    "solo_ofertas": true
   }
@@ -75,10 +75,10 @@
      "normal_envase": null,
      "precio": 6694,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
-      "precio": 6990,
-      "fecha": "2026-12-22"
+      "precio": 6694,
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 6694,
@@ -94,14 +94,14 @@
      "normal_envase": null,
      "precio": 7320,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 7320,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 6120,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -132,10 +132,10 @@
      "normal_envase": null,
      "precio": 6990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 6990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 6290,
@@ -151,14 +151,14 @@
      "normal_envase": null,
      "precio": 7453,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 7453,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 7453,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -179,10 +179,10 @@
      "normal_envase": null,
      "precio": 3195,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 3195,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 3195,
@@ -198,14 +198,14 @@
      "normal_envase": 4190,
      "precio": 4362,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 4362,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 4362,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -236,14 +236,14 @@
      "normal_envase": null,
      "precio": 3790,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 3190,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2590,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -264,14 +264,14 @@
      "normal_envase": null,
      "precio": 11780,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 11780,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 11780,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -283,14 +283,14 @@
      "normal_envase": null,
      "precio": 11960,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 11960,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 11960,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -321,14 +321,14 @@
      "normal_envase": null,
      "precio": 6760,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 6760,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 6760,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -340,14 +340,14 @@
      "normal_envase": null,
      "precio": 6120,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 6120,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 5680,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -368,10 +368,10 @@
      "normal_envase": null,
      "precio": 14490,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 14490,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 11990,
@@ -383,14 +383,14 @@
      "url": "https://www.santaisabel.cl/posta-negra-cat-v-15/p",
      "formato": null,
      "tamano": 1.6,
-     "precio_envase": 16784,
+     "precio_envase": 21584,
      "normal_envase": null,
-     "precio": 10490,
+     "precio": 13490,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 10490,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 10490,
@@ -406,14 +406,14 @@
      "normal_envase": null,
      "precio": 13290,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 13290,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 9890,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -434,14 +434,14 @@
      "normal_envase": 8790,
      "precio": 6891,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 6891,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 6605,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -472,10 +472,10 @@
      "normal_envase": null,
      "precio": 5790,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 5790,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 5590,
@@ -500,14 +500,14 @@
      "normal_envase": null,
      "precio": 7980,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 7980,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 7980,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -519,10 +519,10 @@
      "normal_envase": null,
      "precio": 7900,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 6980,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 6980,
@@ -557,14 +557,14 @@
      "normal_envase": null,
      "precio": 10380,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 10580,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 7406,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -576,14 +576,14 @@
      "normal_envase": null,
      "precio": 8840,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 8840,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 8840,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -604,14 +604,14 @@
      "normal_envase": null,
      "precio": 2990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2590,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -623,10 +623,10 @@
      "normal_envase": null,
      "precio": 3230,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 3230,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2780,
@@ -651,14 +651,14 @@
      "normal_envase": 1510,
      "precio": 1208,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1208,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1208,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -670,14 +670,14 @@
      "normal_envase": 1690,
      "precio": 1352,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1352,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1352,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -708,14 +708,14 @@
      "normal_envase": null,
      "precio": 1086,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1086,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1086,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -727,14 +727,14 @@
      "normal_envase": null,
      "precio": 1017,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1017,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1017,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -755,14 +755,14 @@
      "normal_envase": 3950,
      "precio": 7975,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 7975,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 7975,
-      "fecha": "2026-11-29"
+      "fecha": "2026-12-02"
      }
     },
     "santaisabel": {
@@ -774,14 +774,14 @@
      "normal_envase": null,
      "precio": 6900,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 6900,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 6900,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -812,14 +812,14 @@
      "normal_envase": 7890,
      "precio": 6990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 6990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 5523,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -831,14 +831,14 @@
      "normal_envase": null,
      "precio": 8990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 8990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 8990,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -859,14 +859,14 @@
      "normal_envase": 6450,
      "precio": 990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 990,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -878,14 +878,14 @@
      "normal_envase": null,
      "precio": 950,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 950,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 950,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -916,14 +916,14 @@
      "normal_envase": null,
      "precio": 990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 990,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -935,14 +935,14 @@
      "normal_envase": null,
      "precio": 970,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 930,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 870,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -963,14 +963,14 @@
      "normal_envase": null,
      "precio": 550,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 550,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 550,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -982,14 +982,14 @@
      "normal_envase": null,
      "precio": 530,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 530,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 530,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -1020,14 +1020,14 @@
      "normal_envase": null,
      "precio": 520,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 520,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 520,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -1039,10 +1039,10 @@
      "normal_envase": null,
      "precio": 470,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 470,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 470,
@@ -1058,14 +1058,14 @@
      "normal_envase": 680,
      "precio": 590,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 590,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 450,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -1086,14 +1086,14 @@
      "normal_envase": null,
      "precio": 2722,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2722,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2722,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -1105,14 +1105,14 @@
      "normal_envase": null,
      "precio": 2656,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2656,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2656,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -1143,14 +1143,14 @@
      "normal_envase": null,
      "precio": 2544,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2544,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2222,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -1162,14 +1162,14 @@
      "normal_envase": null,
      "precio": 2456,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2456,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2456,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -1190,14 +1190,14 @@
      "normal_envase": 1190,
      "precio": 990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 990,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -1206,17 +1206,17 @@
      "formato": null,
      "tamano": 1.0,
      "precio_envase": 1000,
-     "normal_envase": 7390,
+     "normal_envase": 1150,
      "precio": 1000,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1000,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1000,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -1247,14 +1247,14 @@
      "normal_envase": null,
      "precio": 910,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 910,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 910,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -1266,14 +1266,14 @@
      "normal_envase": null,
      "precio": 990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
-      "precio": 960,
-      "fecha": "2026-12-22"
+      "precio": 990,
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 910,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -1294,33 +1294,33 @@
      "normal_envase": null,
      "precio": 990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 990,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
-     "nombre_producto": "Harina Máxima Sin Polvos de Hornear 1 kg",
-     "url": "https://www.santaisabel.cl/harina-maxima-sin-polvo-1-kg-1624899/p",
+     "nombre_producto": "Harina Cuisine & Co Sin Polvos de Hornear 1 kg",
+     "url": "https://www.santaisabel.cl/harina-sin-polvo-de-hornear-1-kg-1899550/p",
      "formato": null,
      "tamano": 1.0,
-     "precio_envase": 960,
-     "normal_envase": null,
-     "precio": 960,
+     "precio_envase": 1000,
+     "normal_envase": 1370,
+     "precio": 1000,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 960,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 960,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -1351,14 +1351,14 @@
      "normal_envase": 1390,
      "precio": 910,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 910,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 910,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -1370,14 +1370,14 @@
      "normal_envase": null,
      "precio": 840,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 820,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 820,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -1398,14 +1398,14 @@
      "normal_envase": null,
      "precio": 2490,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2490,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2490,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -1417,14 +1417,14 @@
      "normal_envase": 3650,
      "precio": 2690,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2690,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2690,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -1455,10 +1455,10 @@
      "normal_envase": null,
      "precio": 2390,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2390,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2390,
@@ -1474,14 +1474,14 @@
      "normal_envase": null,
      "precio": 3090,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 3090,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2990,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -1502,14 +1502,14 @@
      "normal_envase": 2720,
      "precio": 1990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1990,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -1521,14 +1521,14 @@
      "normal_envase": 2610,
      "precio": 2200,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2200,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2200,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -1559,33 +1559,33 @@
      "normal_envase": 2790,
      "precio": 2390,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2390,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2390,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
-     "nombre_producto": "Porotos hallados",
-     "url": "https://www.alvi.cl/product/porotos-hallados",
+     "nombre_producto": "Porotos negros",
+     "url": "https://www.alvi.cl/product/porotos-negros-nuestra-cocina-1-kg",
      "formato": "1 Kg",
      "tamano": 1.0,
-     "precio_envase": 2920,
+     "precio_envase": 2590,
      "normal_envase": null,
-     "precio": 2920,
+     "precio": 2590,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2920,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2590,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -1606,14 +1606,14 @@
      "normal_envase": null,
      "precio": 1980,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1980,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1980,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -1625,14 +1625,14 @@
      "normal_envase": 2490,
      "precio": 2846,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2846,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1980,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -1663,14 +1663,14 @@
      "normal_envase": 1150,
      "precio": 2000,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2000,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2000,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -1682,14 +1682,14 @@
      "normal_envase": null,
      "precio": 3371,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2929,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2929,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -1710,14 +1710,14 @@
      "normal_envase": 1690,
      "precio": 690,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 690,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 690,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -1729,14 +1729,14 @@
      "normal_envase": null,
      "precio": 370,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 370,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 370,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -1767,14 +1767,14 @@
      "normal_envase": null,
      "precio": 390,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 390,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 390,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -1786,14 +1786,14 @@
      "normal_envase": null,
      "precio": 380,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 380,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 380,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -1814,14 +1814,14 @@
      "normal_envase": 490,
      "precio": 390,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 390,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 390,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -1833,14 +1833,14 @@
      "normal_envase": null,
      "precio": 480,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 480,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 480,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -1871,14 +1871,14 @@
      "normal_envase": 510,
      "precio": 470,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 470,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 470,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -1890,14 +1890,14 @@
      "normal_envase": null,
      "precio": 540,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 540,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 540,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -1910,18 +1910,18 @@
    "unidad": "un",
    "precios": {
     "jumbo": {
-     "nombre_producto": "Té Negro Emblem Tea Ceylon Blend Original 100 un.",
-     "url": "https://www.jumbo.cl/te-negro-emblem-tea-ceylon-blend-original-100-un-267658/p",
+     "nombre_producto": "Té Ceylán Mildred Tea Caja 200 g 100 un.",
+     "url": "https://www.jumbo.cl/te-ceylan-mildred-tea-caja-200-g-100-bolsas/p",
      "formato": null,
      "tamano": 100.0,
-     "precio_envase": 2090,
-     "normal_envase": 2990,
-     "precio": 2090,
+     "precio_envase": 2290,
+     "normal_envase": 3590,
+     "precio": 2290,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2090,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2090,
@@ -1937,14 +1937,14 @@
      "normal_envase": 2970,
      "precio": 1990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1990,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -1975,14 +1975,14 @@
      "normal_envase": 2490,
      "precio": 2000,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2000,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2000,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -1994,14 +1994,14 @@
      "normal_envase": null,
      "precio": 2620,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2620,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2620,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -2022,14 +2022,14 @@
      "normal_envase": 12790,
      "precio": 9900,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 9900,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 9900,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -2041,10 +2041,10 @@
      "normal_envase": null,
      "precio": 2835,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
-      "precio": 2712,
-      "fecha": "2026-12-22"
+      "precio": 2835,
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2712,
@@ -2079,14 +2079,29 @@
      "normal_envase": null,
      "precio": 2214,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2214,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2214,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
+     }
+    },
+    "alvi": {
+     "nombre_producto": "Detergente lÍquido Smart Clean matic floral 5 L",
+     "url": "https://www.alvi.cl/product/detergente-liquido-smart-clean-matic-floral-5-l",
+     "formato": null,
+     "tamano": 5.0,
+     "precio_envase": 7950,
+     "normal_envase": null,
+     "precio": 4770,
+     "precio_tarjeta": null,
+     "fecha": "2026-12-30",
+     "min_30d": {
+      "precio": 2304,
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -2107,14 +2122,14 @@
      "normal_envase": null,
      "precio": 1244,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1244,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1244,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -2126,14 +2141,14 @@
      "normal_envase": 4050,
      "precio": 1095,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1095,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1095,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -2164,14 +2179,14 @@
      "normal_envase": null,
      "precio": 1281,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1281,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1209,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -2183,14 +2198,14 @@
      "normal_envase": null,
      "precio": 1221,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1221,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1221,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -2211,14 +2226,29 @@
      "normal_envase": null,
      "precio": 3580,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 3580,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2686,
       "fecha": "2026-12-07"
+     }
+    },
+    "santaisabel": {
+     "nombre_producto": "Limpiador Clorox No Salpica 3.8 L",
+     "url": "https://www.santaisabel.cl/clorox-no-salpica-3-8-lt-1972919/p",
+     "formato": null,
+     "tamano": 3.8,
+     "precio_envase": 5090,
+     "normal_envase": null,
+     "precio": 2679,
+     "precio_tarjeta": null,
+     "fecha": "2026-12-30",
+     "min_30d": {
+      "precio": 2679,
+      "fecha": "2026-12-27"
      }
     },
     "tottus": {
@@ -2249,14 +2279,14 @@
      "normal_envase": 2290,
      "precio": 2000,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2000,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2000,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -2277,33 +2307,33 @@
      "normal_envase": 2850,
      "precio": 1195,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1195,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1195,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
-     "nombre_producto": "Limpiador de Pisos Poett Frescura Cítrica 1.8 L",
-     "url": "https://www.santaisabel.cl/limpiador-desinfectante-frescura-citrica-1-8-l-1846760/p",
+     "nombre_producto": "Limpiador de Pisos Poett Alegra Tu Dia 1.8 L",
+     "url": "https://www.santaisabel.cl/limpiador-liquido-alegra-tu-dia-1-8-l-1822453/p",
      "formato": null,
      "tamano": 1.8,
      "precio_envase": 2390,
      "normal_envase": 3050,
      "precio": 1195,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1195,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1195,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -2334,14 +2364,14 @@
      "normal_envase": null,
      "precio": 3590,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 3590,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 3590,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -2353,14 +2383,14 @@
      "normal_envase": null,
      "precio": 990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 990,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -2381,14 +2411,14 @@
      "normal_envase": null,
      "precio": 2992,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2992,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2709,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -2400,14 +2430,14 @@
      "normal_envase": 1740,
      "precio": 2970,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2970,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2148,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -2438,14 +2468,14 @@
      "normal_envase": 12590,
      "precio": 2997,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2997,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2997,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -2457,14 +2487,14 @@
      "normal_envase": null,
      "precio": 3390,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 3390,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 3390,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -2485,14 +2515,14 @@
      "normal_envase": 10150,
      "precio": 1880,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1880,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1669,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -2504,14 +2534,14 @@
      "normal_envase": null,
      "precio": 1000,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1000,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1000,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -2538,14 +2568,14 @@
      "url": "https://www.unimarc.cl/product/pack-jabon-barra-toilette-giselle-3x90gr",
      "formato": "270 g",
      "tamano": 3.0,
-     "precio_envase": 1850,
+     "precio_envase": 1890,
      "normal_envase": null,
-     "precio": 1850,
+     "precio": 1890,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1850,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1850,
@@ -2561,14 +2591,14 @@
      "normal_envase": null,
      "precio": 1890,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1890,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1890,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -2589,10 +2619,10 @@
      "normal_envase": 1030,
      "precio": 990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 980,
@@ -2600,18 +2630,18 @@
      }
     },
     "santaisabel": {
-     "nombre_producto": "Leche Loncoleche Entera 1 L",
-     "url": "https://www.santaisabel.cl/leche-entera-loncoleche-1-l-1820071/p",
+     "nombre_producto": "Leche Soprole Entera Natural 1 L",
+     "url": "https://www.santaisabel.cl/leche-soprole-natural-1-litro/p",
      "formato": null,
      "tamano": 1.0,
-     "precio_envase": 990,
-     "normal_envase": null,
-     "precio": 990,
+     "precio_envase": 1000,
+     "normal_envase": 1190,
+     "precio": 1000,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 990,
@@ -2646,33 +2676,33 @@
      "normal_envase": 1190,
      "precio": 1000,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1000,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 890,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
-     "nombre_producto": "Leche Soprole entera natural 1 L",
-     "url": "https://www.alvi.cl/product/leche-entera-natural-con-tapa-soprole-1-l",
+     "nombre_producto": "Leche entera natural Colun sin tapa 1 L",
+     "url": "https://www.alvi.cl/product/leche-entera-natural-colun-sin-tapa-1-l",
      "formato": null,
      "tamano": 1.0,
-     "precio_envase": 1190,
+     "precio_envase": 1180,
      "normal_envase": null,
-     "precio": 1190,
+     "precio": 1180,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1190,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
-      "precio": 1190,
-      "fecha": "2026-11-29"
+      "precio": 1180,
+      "fecha": "2026-12-30"
      }
     }
    }
@@ -2693,14 +2723,14 @@
      "normal_envase": 2000,
      "precio": 2500,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2500,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2500,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -2712,10 +2742,10 @@
      "normal_envase": 2000,
      "precio": 2487,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2487,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2487,
@@ -2750,14 +2780,14 @@
      "normal_envase": 2850,
      "precio": 2290,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2290,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2000,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -2769,10 +2799,10 @@
      "normal_envase": null,
      "precio": 2590,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
-      "precio": 2670,
-      "fecha": "2026-12-22"
+      "precio": 2590,
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2590,
@@ -2797,14 +2827,14 @@
      "normal_envase": null,
      "precio": 1125,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1125,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1125,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -2816,14 +2846,14 @@
      "normal_envase": null,
      "precio": 1095,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1095,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1095,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -2854,14 +2884,14 @@
      "normal_envase": null,
      "precio": 2190,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2190,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1290,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -2882,14 +2912,14 @@
      "normal_envase": null,
      "precio": 995,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 995,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 995,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -2901,14 +2931,14 @@
      "normal_envase": null,
      "precio": 975,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 975,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 975,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -2939,14 +2969,14 @@
      "normal_envase": null,
      "precio": 1990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1194,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -2958,14 +2988,14 @@
      "normal_envase": null,
      "precio": 1850,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1850,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1850,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -2986,10 +3016,10 @@
      "normal_envase": null,
      "precio": 1045,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1045,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1025,
@@ -3005,10 +3035,10 @@
      "normal_envase": null,
      "precio": 1045,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1045,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1045,
@@ -3043,14 +3073,14 @@
      "normal_envase": null,
      "precio": 2090,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2090,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1254,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -3071,14 +3101,14 @@
      "normal_envase": null,
      "precio": 995,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 995,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 995,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -3090,10 +3120,10 @@
      "normal_envase": null,
      "precio": 995,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 995,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 995,
@@ -3128,14 +3158,14 @@
      "normal_envase": null,
      "precio": 1490,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1490,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 894,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -3156,14 +3186,14 @@
      "normal_envase": null,
      "precio": 1195,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1195,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1045,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -3175,14 +3205,14 @@
      "normal_envase": null,
      "precio": 1145,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1145,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1095,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -3213,14 +3243,14 @@
      "normal_envase": null,
      "precio": 2190,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2190,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2190,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -3232,14 +3262,14 @@
      "normal_envase": null,
      "precio": 1990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1990,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -3260,14 +3290,14 @@
      "normal_envase": 2390,
      "precio": 2025,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2025,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2025,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -3279,14 +3309,14 @@
      "normal_envase": 2350,
      "precio": 1918,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1918,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1918,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -3317,14 +3347,14 @@
      "normal_envase": 2290,
      "precio": 2143,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2143,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2143,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -3336,14 +3366,14 @@
      "normal_envase": null,
      "precio": 2241,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2241,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2241,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -3364,10 +3394,10 @@
      "normal_envase": null,
      "precio": 3990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2990,
@@ -3392,14 +3422,14 @@
      "normal_envase": null,
      "precio": 4990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 4990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 3990,
-      "fecha": "2026-11-29"
+      "fecha": "2026-12-01"
      }
     },
     "tottus": {
@@ -3439,14 +3469,14 @@
      "normal_envase": null,
      "precio": 9490,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 11990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 9190,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -3458,14 +3488,14 @@
      "normal_envase": null,
      "precio": 10990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 10990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 8790,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "unimarc": {
@@ -3477,10 +3507,10 @@
      "normal_envase": 19908,
      "precio": 8990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 8990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 8690,
@@ -3505,14 +3535,14 @@
      "normal_envase": null,
      "precio": 6190,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 6190,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 5826,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -3524,14 +3554,14 @@
      "normal_envase": null,
      "precio": 5990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 5990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 3990,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -3562,14 +3592,14 @@
      "normal_envase": null,
      "precio": 5990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 5990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 3890,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -3581,14 +3611,14 @@
      "normal_envase": null,
      "precio": 10044,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 10044,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 9956,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -3609,14 +3639,14 @@
      "normal_envase": null,
      "precio": 10643,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 10643,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 10643,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -3628,14 +3658,14 @@
      "normal_envase": null,
      "precio": 12143,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 12143,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 12143,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -3666,10 +3696,10 @@
      "normal_envase": 3420,
      "precio": 2890,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2890,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2590,
@@ -3685,10 +3715,10 @@
      "normal_envase": null,
      "precio": 2900,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
-      "precio": 3610,
-      "fecha": "2026-12-22"
+      "precio": 2900,
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2900,
@@ -3713,10 +3743,10 @@
      "normal_envase": 1877,
      "precio": 2347,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2347,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2208,
@@ -3751,14 +3781,14 @@
      "normal_envase": null,
      "precio": 1350,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1350,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1350,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -3779,14 +3809,14 @@
      "normal_envase": 3850,
      "precio": 2990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2961,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -3798,14 +3828,14 @@
      "normal_envase": 3710,
      "precio": 2890,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2890,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2850,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -3836,14 +3866,14 @@
      "normal_envase": null,
      "precio": 2490,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2490,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2490,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -3855,14 +3885,14 @@
      "normal_envase": null,
      "precio": 2930,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2930,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2930,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -3883,14 +3913,14 @@
      "normal_envase": null,
      "precio": 550,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 550,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 550,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -3902,14 +3932,14 @@
      "normal_envase": null,
      "precio": 530,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 530,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 530,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -3940,14 +3970,14 @@
      "normal_envase": null,
      "precio": 810,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 810,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 810,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -3959,10 +3989,10 @@
      "normal_envase": null,
      "precio": 470,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 470,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 470,
@@ -3987,10 +4017,10 @@
      "normal_envase": null,
      "precio": 7090,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 7090,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 7090,
@@ -4006,14 +4036,14 @@
      "normal_envase": null,
      "precio": 7012,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 7012,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 7012,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -4044,14 +4074,14 @@
      "normal_envase": 6990,
      "precio": 6170,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 6170,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 6170,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -4063,14 +4093,14 @@
      "normal_envase": null,
      "precio": 6350,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 6250,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 5980,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -4091,14 +4121,14 @@
      "normal_envase": 5090,
      "precio": 4749,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 4749,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 4749,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -4110,14 +4140,14 @@
      "normal_envase": null,
      "precio": 5655,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 5655,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 5655,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -4148,14 +4178,14 @@
      "normal_envase": 5490,
      "precio": 4150,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 4150,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 4150,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -4167,14 +4197,14 @@
      "normal_envase": null,
      "precio": 8990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 8990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 5950,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -4195,14 +4225,14 @@
      "normal_envase": 990,
      "precio": 1145,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1145,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1145,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -4214,14 +4244,14 @@
      "normal_envase": 990,
      "precio": 1083,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1083,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1083,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -4252,14 +4282,14 @@
      "normal_envase": null,
      "precio": 1456,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1456,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1456,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -4271,14 +4301,14 @@
      "normal_envase": null,
      "precio": 1740,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1740,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1740,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -4299,14 +4329,14 @@
      "normal_envase": null,
      "precio": 1517,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1517,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1517,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -4318,14 +4348,14 @@
      "normal_envase": null,
      "precio": 1403,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1403,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1403,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -4356,14 +4386,14 @@
      "normal_envase": null,
      "precio": 1404,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1404,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1404,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -4375,14 +4405,14 @@
      "normal_envase": null,
      "precio": 2167,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2167,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2167,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -4403,14 +4433,14 @@
      "normal_envase": null,
      "precio": 727,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 727,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 727,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -4422,14 +4452,14 @@
      "normal_envase": 1560,
      "precio": 660,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 660,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 660,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -4460,10 +4490,10 @@
      "normal_envase": 8890,
      "precio": 902,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 902,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 902,
@@ -4479,14 +4509,14 @@
      "normal_envase": null,
      "precio": 2450,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2450,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1800,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -4507,10 +4537,10 @@
      "normal_envase": 600,
      "precio": 488,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
-      "precio": 520,
-      "fecha": "2026-12-22"
+      "precio": 488,
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 370,
@@ -4523,13 +4553,13 @@
      "formato": null,
      "tamano": 10.0,
      "precio_envase": 360,
-     "normal_envase": 27857,
+     "normal_envase": 540,
      "precio": 360,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 360,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 360,
@@ -4564,14 +4594,14 @@
      "normal_envase": null,
      "precio": 470,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 470,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 329,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -4583,14 +4613,14 @@
      "normal_envase": null,
      "precio": 660,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
-      "precio": 480,
-      "fecha": "2026-12-22"
+      "precio": 660,
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 420,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -4611,10 +4641,10 @@
      "normal_envase": 4890,
      "precio": 2022,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2022,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 2022,
@@ -4627,13 +4657,13 @@
      "formato": null,
      "tamano": 0.095,
      "precio_envase": 900,
-     "normal_envase": 9850,
+     "normal_envase": 1090,
      "precio": 853,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
-      "precio": 685,
-      "fecha": "2026-12-22"
+      "precio": 853,
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 685,
@@ -4668,14 +4698,14 @@
      "normal_envase": 2590,
      "precio": 937,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 937,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 937,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -4687,14 +4717,14 @@
      "normal_envase": null,
      "precio": 1040,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
-      "precio": 1766,
-      "fecha": "2026-12-22"
+      "precio": 1040,
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1040,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -4715,10 +4745,10 @@
      "normal_envase": 890,
      "precio": 1139,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1344,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1139,
@@ -4734,14 +4764,14 @@
      "normal_envase": 880,
      "precio": 1126,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1126,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1126,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -4772,14 +4802,14 @@
      "normal_envase": 3450,
      "precio": 2000,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 2000,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1927,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -4791,14 +4821,14 @@
      "normal_envase": null,
      "precio": 1640,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1640,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1640,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -4819,14 +4849,14 @@
      "normal_envase": null,
      "precio": 8081,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 8081,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 5657,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -4838,14 +4868,14 @@
      "normal_envase": 16890,
      "precio": 7267,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 6397,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 5528,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -4876,14 +4906,14 @@
      "normal_envase": 18990,
      "precio": 7387,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 7387,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 6952,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -4895,10 +4925,10 @@
      "normal_envase": null,
      "precio": 7561,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 7561,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 6935,
@@ -4923,14 +4953,14 @@
      "normal_envase": null,
      "precio": 795,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 795,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 795,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -4942,14 +4972,14 @@
      "normal_envase": null,
      "precio": 1590,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1590,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1590,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -4980,14 +5010,14 @@
      "normal_envase": null,
      "precio": 1550,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1590,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 954,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -4999,14 +5029,14 @@
      "normal_envase": null,
      "precio": 1450,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1450,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1450,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
@@ -5027,14 +5057,14 @@
      "normal_envase": null,
      "precio": 1345,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1345,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 995,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -5046,14 +5076,14 @@
      "normal_envase": null,
      "precio": 1245,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1245,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1245,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -5074,25 +5104,6 @@
       "precio": 2590,
       "fecha": "2026-12-22"
      }
-    },
-    "unimarc": {
-     "nombre_producto": "Manzana verde importada granel 500 g",
-     "url": "https://www.unimarc.cl/product/manzana-verde-importada-kg-2",
-     "formato": "500 g",
-     "tamano": 0.5,
-     "precio_envase": 1495,
-     "normal_envase": 1525,
-     "precio": 2990,
-     "precio_tarjeta": null,
-     "fecha": "2026-12-29",
-     "antes": {
-      "precio": 2990,
-      "fecha": "2026-12-22"
-     },
-     "min_30d": {
-      "precio": 1554,
-      "fecha": "2026-11-29"
-     }
     }
    }
   },
@@ -5112,14 +5123,14 @@
      "normal_envase": null,
      "precio": 1025,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1025,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1025,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "santaisabel": {
@@ -5131,14 +5142,14 @@
      "normal_envase": null,
      "precio": 995,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 995,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 995,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "tottus": {
@@ -5169,14 +5180,14 @@
      "normal_envase": null,
      "precio": 1990,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1990,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1194,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     },
     "alvi": {
@@ -5188,14 +5199,14 @@
      "normal_envase": null,
      "precio": 1890,
      "precio_tarjeta": null,
-     "fecha": "2026-12-29",
+     "fecha": "2026-12-30",
      "antes": {
       "precio": 1890,
-      "fecha": "2026-12-22"
+      "fecha": "2026-12-23"
      },
      "min_30d": {
       "precio": 1890,
-      "fecha": "2026-11-29"
+      "fecha": "2026-11-30"
      }
     }
    }
